@@ -52,7 +52,7 @@ The persistent starting record is `store/kit.rl` in this repository (a Relate si
 
 - The public website (see the live URL in the submission pack).
 - The committed store in this repository.
-- The official Relate engine running in the browser.
+- The official Relate engine running in the browser (local copy from `npm run dev`, or the official 1.4.0 package on the public npm CDN for the hosted site).
 
 ## What is not live
 
