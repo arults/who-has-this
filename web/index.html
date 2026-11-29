@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Who Has This</title>
+    <meta name="description" content="See who has a key, a kit, or a tool, from the recorded handoffs." />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Who Has This</h1>
+        <p class="tag">See who has it now.</p>
+      </header>
+
+      <nav class="items" id="items" aria-label="Items"></nav>
+
+      <section class="stage" aria-live="polite">
+        <div class="glance" id="glance" data-state="idle">
+          <div class="item-name" id="itemName"></div>
+          <div class="hero" id="hero">—</div>
+          <div class="path" id="path"></div>
+          <div class="hint" id="hint"></div>
+        </div>
+      </section>
+
+      <form id="handoff-form">
+        <input type="hidden" id="item" name="item" />
+        <div class="row">
+          <label>
+            Passed by
+            <select id="from" name="from"></select>
+          </label>
+          <label>
+            Passed to
+            <select id="to" name="to"></select>
+          </label>
+          <button type="submit">Pass it</button>
+        </div>
+      </form>
+
+      <p class="example-row">
+        <button type="button" id="reset">Restore the starting record</button>
+      </p>
+
+      <p class="honest">Who has it is the end of the handoff path, not a status someone typed.</p>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

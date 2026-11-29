@@ -1,0 +1,10 @@
+
+.DS_Store
+.env
+.env.*
+dist/
+node_modules/
+site-static/
+web/dist/
+web/node_modules/
+web/public/relate/

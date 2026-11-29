@@ -1,0 +1,17 @@
+{
+  "name": "who-has-this",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run copy-wasm && vite",
+    "build": "npm run copy-wasm && vite build",
+    "preview": "vite preview",
+    "copy-wasm": "node scripts/copy-wasm.mjs"
+  },
+  "dependencies": {
+    "@relate/relate-wasm": "^1.4.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.21"
+  }
+}
